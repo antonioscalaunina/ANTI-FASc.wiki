@@ -11,6 +11,8 @@
 
 ANTI-FASc (acronym for Automatic Numerical Tsunami Initial conditions: on-the-Fly rupture Areas and earthquake Scenarios) is a **free** and **open source** software platform aimed to the fast computation of large ensembles of slip distributions on complex non-planar fault interfaces (Maesano et al. 2017, Sci. Rep.; Tonini et al. 2021, GJI) such as the subducting plates. These slip models can be promptly used as initial conditions for the computation of tsunami scenarios in the framework of both Seismic-Probabilistic Tsunami Harzard Assessment (see Scala et al. 2020 PAGEOPH - Basili et al. 2021 Frontiers) and for real-time Probabilisitic Tsunami Forecasting (see Selva et al. 2021 Nature). All the released versions are available and can be downloaded at the following DOI: https://zenodo.org/doi/10.5281/zenodo.7101459.
 
+The software is mainly targeted at **researchers and scientists in the field of seismology and tsunami science**, and to **tsunami services providers** who are interested in characterizing, with as much as possible physical accuracy, large number of possible 
+
 ## References
 
 Basili R. et al. (2021), The Making of the NEAM Tsunami Hazard Model 2018 (NEAMTHM18), Frontiers in Earth Science, DOI: http://www.doi.org/10.3389/feart.2020.616594
