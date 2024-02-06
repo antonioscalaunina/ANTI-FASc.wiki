@@ -13,7 +13,7 @@ ANTI-FASc (acronym for Automatic Numerical Tsunami Initial conditions: on-the-Fl
 
 ## References
 
-Basili R. et al. (2021), The Making of the NEAM Tsunami Hazard Model 2018 (NEAMTHM18), Frontiers in Earth Science, DOI: [www.doi.org/10.3389/feart.2020.616594]
+Basili R. et al. (2021), The Making of the NEAM Tsunami Hazard Model 2018 (NEAMTHM18), Frontiers in Earth Science, DOI: [http://www.doi.org/10.3389/feart.2020.616594]
 
 Herrero and Murphy (2018), Self-similar slip distributions on irregular shaped faults, Geophysical Journal International, DOI: 10.1093/gji/ggy104
 
