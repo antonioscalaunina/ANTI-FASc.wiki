@@ -3,7 +3,7 @@
 ## Summary
 
 1. [What is ANTI-FASc](https://github.com/antonioscalaunina/ANTI-FASc/wiki#what-is-anti-fasc)
-1. [References] (https://github.com/antonioscalaunina/ANTI-FASc/wiki#references)
+1. [References](https://github.com/antonioscalaunina/ANTI-FASc/wiki#references)
 
 
 
