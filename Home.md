@@ -21,7 +21,7 @@ The different steps leading from the initial geometrical description of the seis
 ## License Notice
 
 
-## References
+## 4. References
 
 Basili R. et al. (2021), The Making of the NEAM Tsunami Hazard Model 2018 (NEAMTHM18), Frontiers in Earth Science, DOI: http://www.doi.org/10.3389/feart.2020.616594
 
