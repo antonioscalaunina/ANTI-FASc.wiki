@@ -5,7 +5,7 @@
 1. [What is ANTI-FASc](https://github.com/antonioscalaunina/ANTI-FASc/wiki#what-is-anti-fasc)
 1. [License Notice](https://github.com/antonioscalaunina/ANTI-FASc/wiki#license-notice)
 1. [Running ANTI-FASc](https://github.com/antonioscalaunina/ANTI-FASc/wiki#running-anti-fasc)
-> 1. [Pre-process](https://github.com/antonioscalaunina/ANTI-FASc/wiki#pre-process)
+>  [Pre-process](https://github.com/antonioscalaunina/ANTI-FASc/wiki#pre-process)
 1. [References](https://github.com/antonioscalaunina/ANTI-FASc/wiki#references)
 
 
