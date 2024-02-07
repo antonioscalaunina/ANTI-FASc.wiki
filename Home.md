@@ -3,17 +3,20 @@
 ## Summary
 
 1. [What is ANTI-FASc](https://github.com/antonioscalaunina/ANTI-FASc/wiki#what-is-anti-fasc)
+1. License Notice
+1. > ddd
 1. [References](https://github.com/antonioscalaunina/ANTI-FASc/wiki#references)
 
 
 
-## What is ANTI-FASc
+## 1. What is ANTI-FASc
 
 ANTI-FASc (acronym for Automatic Numerical Tsunami Initial conditions: on-the-Fly rupture Areas and earthquake Scenarios) is a **free** and **open source** software platform aimed to the fast computation of large ensembles of slip distributions on complex non-planar fault interfaces (Maesano et al. 2017, Sci. Rep.; Tonini et al. 2021, GJI) such as the subducting plates. These slip models can be promptly used as initial conditions for the computation of tsunami scenarios in the framework of both Seismic-Probabilistic Tsunami Harzard Assessment (see Scala et al. 2020 PAGEOPH - Basili et al. 2021 Frontiers) and for real-time Probabilisitic Tsunami Forecasting (see Selva et al. 2021 Nature). All the released versions are available and can be downloaded at the following DOI: https://zenodo.org/doi/10.5281/zenodo.7101459.
 
 The software is mainly targeted at **researchers and scientists in the field of seismology and tsunami science**, and to **tsunami services providers** who are interested in characterizing, with as much as possible physical accuracy, large number of realistic earthquake scenarios either to develop cutting-edge research analysis or to provide estimate of both long-term (e.g. Probabilistic Tsunami Hazard Assessment - PTHA) or short-term (e.g. Tsunami Early Warning) hazard estimation.
 
-ANTI-FASc requires as input a description of the fault geometry reporting for each point of a predefined discreization the latitude, the longitude and the depth. As an example, ANTI-FASc is able to process files like the one at the following link https://raw.githubusercontent.com/antonioscalaunina/ANTI-FASc/main/utils/sz_slabs/kur_slab2_dep_02.24.18.xyz. Such kind of files have been made available for most of the subducting plates on the Earth thanks to the project Slab 2.0 (Hayes et al. 2018) and can be found at the webpage https://www.sciencebase.gov/catalog/item/5aa1b00ee4b0b1c392e86467  
+ANTI-FASc requires as input a description of the fault geometry reporting for each point of a predefined discreization the latitude, the longitude and the depth. As an example, ANTI-FASc is able to process files like the one at the following link https://raw.githubusercontent.com/antonioscalaunina/ANTI-FASc/main/utils/sz_slabs/kur_slab2_dep_02.24.18.xyz. Such kind of files have been made available for most of the subducting plates on the Earth thanks to the project Slab 2.0 (Hayes et al. 2018) and can be found at the webpage https://www.sciencebase.gov/catalog/item/5aa1b00ee4b0b1c392e86467.
+The different steps leading from the initial geometrical description of the seismogenic area of interest to the computation of ensembles of stochastic slip distributions are summarized in Table 1 and will be described in details in the Section
 
 ## References
 
