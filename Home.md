@@ -20,7 +20,7 @@ ANTI-FASc requires as input a description of the fault geometry reporting for ea
 The different steps leading from the initial geometrical description of the seismogenic area of interest to the computation of ensembles of stochastic slip distributions are summarized in Table 1 and will be described in details in the Section [Running ANTI-FASc](https://github.com/antonioscalaunina/ANTI-FASc/wiki#running-anti-fasc)
 | Phase | Algorithm | Description |
 | :---: | :---: | :---: |
-| Pre-process | Mesh Generation | *Delaunay triangulation*: |
+| Pre-process | Mesh Generation | **Delaunay triangulation**: in this step, starting from the provided geometry a triangular mesh is computed. The user can select the maximum depth to be included in the mesh and the average size of the cells|
 
 
 ## License Notice
