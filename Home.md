@@ -3,7 +3,7 @@
 ## Summary
 
 1. [What is ANTI-FASc](https://github.com/antonioscalaunina/ANTI-FASc/wiki#what-is-anti-fasc)
-1. License Notice
+1. 
 1. > ddd
 1. [References](https://github.com/antonioscalaunina/ANTI-FASc/wiki#references)
 
@@ -17,6 +17,9 @@ The software is mainly targeted at **researchers and scientists in the field of 
 
 ANTI-FASc requires as input a description of the fault geometry reporting for each point of a predefined discreization the latitude, the longitude and the depth. As an example, ANTI-FASc is able to process files like the one at the following link https://raw.githubusercontent.com/antonioscalaunina/ANTI-FASc/main/utils/sz_slabs/kur_slab2_dep_02.24.18.xyz. Such kind of files have been made available for most of the subducting plates on the Earth thanks to the project Slab 2.0 (Hayes et al. 2018) and can be found at the webpage https://www.sciencebase.gov/catalog/item/5aa1b00ee4b0b1c392e86467.
 The different steps leading from the initial geometrical description of the seismogenic area of interest to the computation of ensembles of stochastic slip distributions are summarized in Table 1 and will be described in details in the Section
+
+## License Notice
+
 
 ## References
 
