@@ -18,11 +18,19 @@ The software is mainly targeted at **researchers and scientists in the field of 
 
 ANTI-FASc requires as input a description of the fault geometry reporting for each point of a predefined discreization the latitude, the longitude and the depth. As an example, ANTI-FASc is able to process files like the one at the following link https://raw.githubusercontent.com/antonioscalaunina/ANTI-FASc/main/utils/sz_slabs/kur_slab2_dep_02.24.18.xyz. Such kind of files have been made available for most of the subducting plates on the Earth thanks to the project Slab 2.0 (Hayes et al. 2018) and can be found at the webpage https://www.sciencebase.gov/catalog/item/5aa1b00ee4b0b1c392e86467.
 The different steps leading from the initial geometrical description of the seismogenic area of interest to the computation of ensembles of stochastic slip distributions are summarized in Table 1 and will be described in details in the Section [Running ANTI-FASc](https://github.com/antonioscalaunina/ANTI-FASc/wiki#running-anti-fasc)
+
+
+Table 1: Scheme of the different phase and modules of ANTI-FASc
 | Phase | Algorithm | Description |
 | :---: | :---: |:--- |
 | Pre-process | Mesh Generation | The mesh is computed through a **Delaunay triangulation**: in this step, starting from the provided geometry a triangular mesh is computed. The user can select the maximum depth to be included in the mesh and the average size of the cells|
-| | Source selection | In this step a certain number of possible rupturing area barycenters are selected. The user can make different choices for an optimal selection in this phase like the minimum distance of source barycenters from the mesh boundaries or minimum interdistance between selected barycenters. These choices depend on different possible applications and the size of the modelled events
+| | Source selection | In this step a certain number of possible rupturing area barycenters are selected. The user can make different choices for an optimal selection in this phase like the minimum distance of source barycenters from the mesh boundaries or minimum interdistance between selected barycenters. These choices depend on different possible applications and the size of the modelled events and hence require that users select the magnitude bins and one (or more) scaling laws between the magnitude and the geometry of the source|
+| Processing | Rupture areas | In this phase, for each selected source (barycenter) a rupture surface is defined. The geometrical extension of the ruptures must be defined accordingly to the same magnitude sampling and scaling law(s) selected in the preprocess steps. The user can select either a circular or a rectangular shape |  
+| | k<sup>-2</sup> slip distribution | For each of the selected rupture area a certain number of stochastic k<sup>-2</sup> slip distribution are realized. The user can select the number of distributions, the number of slip main asperities to be modelled and to impose either a depth-dependent or depth-independent rigidity/stress-drop model |
+| Post-Process | Slip distribution plots | Within the distributed versions is included a simple MATLAB scripts allowing to plot the computed the slip distributions with the aim of preliminarily checking the outputs |
 
+
+The Scheme is summarized in Figure 1
 
 ## License Notice
 
