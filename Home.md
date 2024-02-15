@@ -1,5 +1,7 @@
 # Welcome to the ANTI-FASc wiki!
 
+### DISCLAIMER: This wiki documentation is under construction. It is planned to be completed by June 2024
+
 ## Summary
 
 1. [What is ANTI-FASc](https://github.com/antonioscalaunina/ANTI-FASc/wiki#what-is-anti-fasc)
