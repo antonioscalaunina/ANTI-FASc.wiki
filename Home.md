@@ -2,6 +2,7 @@
 
 
 ![a7cc84c803a7320f62aec443dfd85fce](https://github.com/antonioscalaunina/ANTI-FASc/assets/90616800/6e17abba-9cb5-44cb-bc57-fea374ec25b6)
+
 ### DISCLAIMER: This wiki documentation is under construction. It is planned to be completed by June 2024
 
 ## Summary
