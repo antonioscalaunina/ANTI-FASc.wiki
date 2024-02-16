@@ -1,7 +1,7 @@
 # Welcome to the ANTI-FASc wiki!
 
 
-![a7cc84c803a7320f62aec443dfd85fce](https://github.com/antonioscalaunina/ANTI-FASc/assets/90616800/6e17abba-9cb5-44cb-bc57-fea374ec25b6)
+![Under Construction](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.mastercopy.it%2Fwordpress%2Fwp-content%2Fuploads%2F2019%2F09%2FUnder-Construction-Sign-e1546880752659.png&tbnid=YVU_eFb1GnATqM&vet=12ahUKEwj5zqTp2q-EAxX85LsIHb7vDZUQMygBegQIARBa..i&imgrefurl=https%3A%2F%2Fwww.mastercopy.it%2Fportalecliente%2Funder-construction-sign-e1546880752659%2F&docid=4a6ogHaqocWfQM&w=500&h=236&q=under%20construction&ved=2ahUKEwj5zqTp2q-EAxX85LsIHb7vDZUQMygBegQIARBa)
 
 ### DISCLAIMER: This wiki documentation is under construction. It is planned to be completed by June 2024
 
