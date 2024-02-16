@@ -4,8 +4,6 @@
 ![Cattura](https://github.com/antonioscalaunina/ANTI-FASc/assets/90616800/50025bf4-df43-4ae3-a104-a6e009a184f5)
 
 
-![Under Construction](https://www.fcei.it/wp-content/uploads/2017/04/Under-construction-300x225.png)
-
 ### DISCLAIMER: This wiki documentation is under construction. It is planned to be completed by June 2024
 
 ## Summary
