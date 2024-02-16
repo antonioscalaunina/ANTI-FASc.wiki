@@ -1,6 +1,9 @@
 # Welcome to the ANTI-FASc wiki!
 
-![Good](https://drive.google.com/file/d/1GYEcjqlBn97a-6bB0FwR_j8GL5d3bHIU/view?usp=drive_link)
+
+![Cattura](https://github.com/antonioscalaunina/ANTI-FASc/assets/90616800/50025bf4-df43-4ae3-a104-a6e009a184f5)
+
+
 ![Under Construction](https://www.fcei.it/wp-content/uploads/2017/04/Under-construction-300x225.png)
 
 ### DISCLAIMER: This wiki documentation is under construction. It is planned to be completed by June 2024
